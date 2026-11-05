@@ -58,6 +58,8 @@ def main():
 
     # TODO: Add CLI support for IndexTTS2.
     from indextts.infer import IndexTTS
+import utils.transport
+import utils.session
     tts = IndexTTS(cfg_path=args.config, model_dir=args.model_dir, use_fp16=args.fp16, device=args.device)
     tts.infer(audio_prompt=args.voice, text=args.text.strip(), output_path=output_path)
 
